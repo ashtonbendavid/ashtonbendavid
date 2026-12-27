@@ -5,6 +5,7 @@ I study economics at UC Santa Barbara and build AI agents and the go-to-market a
 ### Building
 
 **[AI Assembled](https://github.com/ashtonbendavid/ai-assembled)** (in progress) · [live site](https://ashtonbendavid.github.io/ai-assembled/)
+
 A map of AI's physical supply chain: 392 companies, 785 links and 101 data centers, with three agents that check claims, hunt for gaps and track shortages.
 
 ### Working on
